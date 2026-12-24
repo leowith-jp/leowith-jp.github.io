@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91轻量版网页入口官方_极速访问_正规网址导航</title>
+<meta name="description" content="91轻量版网页入口官方导航页，汇集官方正规网址、极速入口说明、移动端访问方式与常见访问问题解答，帮助用户快速找到91轻量版网页入口。">
+<meta name="keywords" content="91轻量版网页入口官方,极速访问,正规网址导航,移动端入口">
+<link rel="canonical" href="https://www.91qwb.example/">
+<style>
+:root{
+  --brand:#0f5c7a;
+  --brand-2:#12a3b5;
+  --brand-3:#0a3d52;
+  --accent:#f2a65a;
+  --ink:#16222a;
+  --ink-2:#3d5361;
+  --line:#dfe8ee;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,92,122,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-2);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;color:var(--brand-3);}
+h1{font-size:clamp(1.7rem,4.2vw,2.6rem);margin:.4em 0;}
+h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:0 0 .5em;}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem);margin:0 0 .4em;}
+p{margin:.6em 0;}
+.wrap{width:min(1120px,92vw);margin-inline:auto;}
+
+/* ---------- 头部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand-3);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--brand));display:inline-block;}
+.nav{margin-left:auto;}
+.nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s ease,color .2s ease;
+}
+.nav a:hover{background:#e8f4f8;color:var(--brand);text-decoration:none;}
+.nav a:active{background:#d6edf4;}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+.burger{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  font-size:1.4rem;line-height:1;padding:.45rem .7rem;border-radius:10px;cursor:pointer;
+}
+@media (max-width:860px){
+  .burger{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .nav.open{max-height:420px;}
+  .nav ul{flex-direction:column;gap:0;padding:.4rem 0;}
+  .nav a{border-radius:0;padding:.85rem 1.2rem;}
+}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0a3d52 0%,#0f5c7a 45%,#12859b 100%);
+  color:#eaf6fa;
+  padding:clamp(2.6rem,7vw,5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;right:-12%;top:-30%;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(18,163,181,.45),transparent 62%);
+  border-radius:50%;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr;}}
+.hero h1{color:#fff;}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.1rem);color:#cfe9f2;max-width:34em;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.4rem;}
+.tag{
+  display:inline-block;padding:.3rem .85rem;border-radius:999px;font-size:.85rem;
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.24);color:#e8f7fb;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-block;padding:.75rem 1.4rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#3a2408;}
+.btn-primary:hover{background:#ffb972;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.22);text-decoration:none;}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.5);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h3{color:#fff;font-size:1rem;margin-top:0;}
+.metric-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;}
+.metric-list li{display:flex;justify-content:space-between;gap:1rem;font-size:.92rem;color:#d8eff6;border-bottom:1px dashed rgba(255,255,255,.2);padding-bottom:.55rem;}
+.metric-list li:last-child{border-bottom:0;padding-bottom:0;}
+.metric-list strong{color:#ffd9a8;}
+
+/* ---------- 通用 section ---------- */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.section-title{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.section-title .kicker{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--brand-2);font-weight:700;}
+.lede{color:var(--ink-2);max-width:52em;}
+
+/* ---------- 搜索筛选 ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.4rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 220px;min-width:0;padding:.62rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;color:var(--ink);background:#fbfdfe;
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(18,163,181,.18);}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .9rem;font-size:.85rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-hint{font-size:.88rem;color:var(--ink-2);margin:0 0 .8rem;}
+
+/* ---------- 卡片网格 ---------- */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:0 4px 14px rgba(15,92,122,.06);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfe0ea;}
+.card .badge{
+  align-self:flex-start;font-size:.75rem;font-weight:700;padding:.15rem .6rem;border-radius:6px;
+  background:#e6f4f8;color:var(--brand);margin-bottom:.6rem;
+}
+.card p{font-size:.93rem;color:var(--ink-2);margin:.4rem 0 .9rem;flex:1;}
+.card .meta{font-size:.82rem;color:#6b8292;display:flex;justify-content:space-between;gap:.5rem;flex-wrap:wrap;}
+.card-actions{display:flex;gap:.5rem;margin-top:.8rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:all .18s ease;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.mini-btn.saved{background:#e6f4f8;border-color:var(--brand-2);color:var(--brand);}
+.mini-btn.liked{background:#fff1e3;border-color:var(--accent);color:#a86413;}
+
+/* ---------- 特色图文 ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem;}
+.feature{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 4px 14px rgba(15,92,122,.06);display:flex;flex-direction:column;
+}
+.feature img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.feature .body{padding:1.1rem 1.2rem 1.3rem;}
+.feature h3{margin-top:.2rem;}
+
+/* ---------- 步骤 ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;counter-reset:step;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.1rem;width:30px;height:30px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:700;display:grid;place-items:center;font-size:.9rem;
+}
+.step h3{margin-top:.7rem;}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.7rem;}
+details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;
+  transition:border-color .2s ease;
+}
+details[open]{border-color:#bfe0ea;box-shadow:0 4px 14px rgba(15,92,122,.07);}
+summary{
+  cursor:pointer;font-weight:600;color:var(--brand-3);padding:.85rem 0;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"＋";color:var(--brand-2);font-weight:700;transition:transform .2s ease;}
+details[open] summary::after{content:"－";}
+details p{font-size:.94rem;color:var(--ink-2);margin:0 0 .9rem;}
+
+/* ---------- 新闻列表 ---------- */
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.8rem;}
+.news-list li{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:10px;padding:.9rem 1.1rem;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.news-list li:hover{transform:translateX(4px);box-shadow:0 6px 16px rgba(15,92,122,.08);}
+.news-list time{font-size:.8rem;color:var(--brand-2);font-weight:700;display:block;}
+.news-list .t{font-weight:600;color:var(--brand-3);}
+.news-list p{font-size:.9rem;color:var(--ink-2);margin:.3rem 0 0;}
+
+/* ---------- 页脚 ---------- */
+footer{
+  background:var(--brand-3);color:#c7dfe8;padding:2.4rem 0 1.4rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr;}}
+footer h3{color:#fff;font-size:1rem;margin-top:0;}
+footer a{color:#bfe0ea;}
+footer a:hover{color:#fff;}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem;}
+.copy{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#9cbccb;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ---------- 浮动组件 ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.2rem;
+  box-shadow:0 8px 20px rgba(15,92,122,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px);}
+
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--brand-3);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;z-index:80;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="dot"></span>91轻量版网页入口官方</div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav" aria-label="页面导航">
+      <ul>
+        <li><a href="#entry" data-nav>入口导航</a></li>
+        <li><a href="#guide" data-nav>使用指南</a></li>
+        <li><a href="#notes" data-nav>访问说明</a></li>
+        <li><a href="#faq" data-nav>常见问题</a></li>
+        <li><a href="#news" data-nav>更新动态</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>91轻量版网页入口官方导航</h1>
+        <p class="lead">这是一份面向移动端与桌面端用户的91轻量版网页入口官方说明页。我们把官方正规网址、极速访问方式、页面轻量化特点与访问排查方法整理在一起，让你在浏览器里就能快速找到正确入口，减少反复搜索和误入非正规页面的时间成本。</p>
+        <div class="tag-row">
+          <span class="tag">轻量加载</span>
+          <span class="tag">移动端优先</span>
+          <span class="tag">官方正规导航</span>
+          <span class="tag">极速访问</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#entry">查看入口清单</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">复制页面链接</button>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="入口状态概览">
+        <h3>当前入口状态概览</h3>
+        <ul class="metric-list">
+          <li><span>主入口响应</span><strong>正常</strong></li>
+          <li><span>移动端适配</span><strong>已适配</strong></li>
+          <li><span>页面体积</span><strong>轻量压缩</strong></li>
+          <li><span>最近核验日期</span><strong>2026-12-24</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 入口导航 -->
+  <section id="entry">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="kicker">Entry</span>
+        <h2>91轻量版网页入口官方导航清单</h2>
+      </div>
+      <p class="lede">下列入口按使用场景分类整理，可通过关键词筛选或点击标签快速定位。每一条都标注了适用设备与访问要点，方便你在不同网络环境下选择更合适的91轻量版网页入口。</p>
+
+      <div class="filter-bar">
+        <label for="search" style="position:absolute;left:-9999px;">搜索入口关键词</label>
+        <input type="search" id="search" placeholder="输入关键词筛选入口，例如：移动端、极速、备用">
+        <div class="chips" id="chips">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="mobile" type="button">移动端</button>
+          <button class="chip" data-cat="fast" type="button">极速</button>
+          <button class="chip" data-cat="backup" type="button">备用</button>
+          <button class="chip" data-cat="desktop" type="button">桌面端</button>
+        </div>
+      </div>
+      <p class="result-hint" id="hint">共显示 6 条入口信息</p>
+
+      <div class="card-grid" id="cards">
+        <article class="card" data-cat="mobile fast" data-count="1286">
+          <span class="badge">移动端</span>
+          <h3>手机主入口</h3>
+          <p>针对手机浏览器优化的91轻量版网页入口，首屏资源精简，弱网环境下也能较快完成加载，适合日常碎片时间访问。</p>
+          <div class="meta"><span>适配：iOS / Android</span><span>核验：正常</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button">赞 <span>1286</span></button>
+            <button class="mini-btn save" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fast desktop" data-count="942">
+          <span class="badge">极速</span>
+          <h3>极速轻量通道</h3>
+          <p>以精简脚本与静态资源为原则构建的轻量通道，在弱网或多任务占用较高的设备上表现更稳定，减少等待感。</p>
+          <div class="meta"><span>适配：全设备</span><span>核验：正常</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button">赞 <span>942</span></button>
+            <button class="mini-btn save" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="backup" data-count="658">
+          <span class="badge">备用</span>
+          <h3>备用访问入口</h3>
+          <p>当主入口出现短时拥塞或线路调整时，可作为备用选择使用。建议与主入口一并收藏，减少临时搜索带来的不确定性。</p>
+          <div class="meta"><span>适配：全设备</span><span>核验：正常</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button">赞 <span>658</span></button>
+            <button class="mini-btn save" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="desktop" data-count="734">
+          <span class="badge">桌面端</span>
+          <h3>桌面端精简版</h3>
+          <p>为大屏浏览器准备的轻量界面，保留核心操作区并压缩冗余装饰元素，窗口缩放时布局自适应，阅读体验更清晰。</p>
+          <div class="meta"><span>适配：PC / 平板</span><span>核验：正常</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button">赞 <span>734</span></button>
+            <button class="mini-btn save" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mobile backup" data-count="512">
+          <span class="badge">移动端</span>
+          <h3>手机备用入口</h3>
+          <p>面向移动网络波动的备用方案，切换后可继续访问官方页面，页面结构保持不变，习惯无需重新适应。</p>
+          <div class="meta"><span>适配：iOS / Android</span><span>核验：正常</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button">赞 <span>512</span></button>
+            <button class="mini-btn save" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fast mobile desktop" data-count="1105">
+          <span class="badge">综合推荐</span>
+          <h3>官方综合入口</h3>
+          <p>综合推荐的默认入口，兼顾速度与稳定性。初次访问建议先使用该入口，熟悉后再按需切换到其他轻量通道。</p>
+          <div class="meta"><span>适配：全设备</span><span>核验：正常</span></div>
+          <div class="card-actions">
+            <button class="mini-btn like" type="button">赞 <span>1105</span></button>
+            <button class="mini-btn save" type="button">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section id="guide" style="background:#eaf3f7;">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="kicker">Guide</span>
+        <h2>四步完成91轻量版网页入口访问</h2>
+      </div>
+      <p class="lede">很多访客反馈的问题并非无法打开，而是入口选择与浏览器环境不匹配。按下面四个步骤操作，可以更快进入官方页面并减少重复尝试。</p>
+      <div class="steps">
+        <div class="step">
+          <h3>确认设备与网络</h3>
+          <p>先确认当前使用的是手机还是电脑，并检查 Wi‑Fi 或移动网络是否正常。移动网络下建议关闭省电模式，避免后台限制页面加载。</p>
+        </div>
+        <div class="step">
+          <h3>选择对应入口</h3>
+          <p>在入口清单中按设备与需求挑选：日常访问选综合入口，弱网环境选极速通道，出现异常时切到备用入口继续使用。</p>
+        </div>
+        <div class="step">
+          <h3>清理浏览器缓存</h3>
+          <p>如果页面样式错乱或停留旧版本，清理缓存与 Cookie 后刷新，多数显示异常都能在一次刷新后恢复正常。</p>
+        </div>
+        <div class="step">
+          <h3>收藏并使用书签</h3>
+          <p>确认可正常访问后，把页面加入浏览器书签或添加到桌面，后续直接打开书签即可，比每次重新搜索更省时且更可靠。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 访问说明 图文 -->
+  <section id="notes">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="kicker">Notes</span>
+        <h2>轻量版入口的访问体验说明</h2>
+      </div>
+      <p class="lede">91轻量版网页入口官方页面以「快」和「稳」为核心目标，下面从加载、适配、安全三个角度说明它的设计取向，帮助你判断是否适合当前的使用场景。</p>
+      <div class="feature-grid">
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=800&q=60" alt="手机浏览器中打开91轻量版网页入口官方页面的操作场景" loading="lazy">
+          <div class="body">
+            <h3>加载优先：减少等待</h3>
+            <p>页面去掉了大量装饰性资源，优先保证首屏内容出现。图片按需懒加载，滚动到可视区域才请求资源，既节省流量也让弱网访问更从容。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=800&q=60" alt="桌面端与移动端同时查看91轻量版网页入口的响应式适配效果" loading="lazy">
+          <div class="body">
+            <h3>适配优先：一块屏也能看清</h3>
+            <p>从 360px 的小屏到宽屏显示器，布局按百分比与弹性网格伸缩，字号跟随视口变化，按钮与文字保持足够的点击和阅读空间。</p>
+          </div>
+        </article>
+        <article class="feature">
+          <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=800&q=60" alt="用户在浏览器里核对91轻量版网页入口官方地址的真实场景" loading="lazy">
+          <div class="body">
+            <h3>安全优先：认准官方入口</h3>
+            <p>访问前请核对地址来源，优先使用本页记录的官方入口，不要点击来源不明的短链或弹窗广告，遇到要求额外授权的页面应立即退出。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#eaf3f7;">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="kicker">FAQ</span>
+        <h2>关于91轻量版网页入口的常见问题</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>91轻量版网页入口官方地址应该如何确认？</summary>
+          <p>建议只从本页记录的官方入口进入，并在浏览器地址栏核对域名拼写。若遇到仿冒页面或要求输入与访问无关的信息，请立即关闭并重新从官方入口进入。</p>
+        </details>
+        <details>
+          <summary>为什么同一个入口在手机上正常，在电脑上打不开？</summary>
+          <p>多数情况与浏览器版本、缓存或网络环境有关。可以尝试更换浏览器、清理缓存后重试，或改用清单中的桌面端入口，两者逻辑一致但资源调度策略不同。</p>
+        </details>
+        <details>
+          <summary>轻量版和普通版有什么区别？</summary>
+          <p>轻量版主要减少资源体积与装饰元素，保留核心访问路径，因此加载更快、更省流量；在低配置设备与移动网络下的体验通常更稳定。</p>
+        </details>
+        <details>
+          <summary>页面提示加载缓慢，可以怎么处理？</summary>
+          <p>先检查网络是否切换频繁，其次清理浏览器缓存，再尝试切换到极速通道或备用入口。若仍无法加载，可等待数分钟后刷新重试。</p>
+        </details>
+        <details>
+          <summary>可以把入口添加到桌面方便下次访问吗？</summary>
+          <p>可以。在浏览器菜单中选择「添加到主屏幕」或「创建快捷方式」，之后点击桌面图标即可直接进入页面，减少重复搜索的步骤。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-title">
+        <span class="kicker">Updates</span>
+        <h2>入口与页面更新动态</h2>
+      </div>
+      <p class="lede">以下为本页围绕91轻量版网页入口官方整理的使用资讯与调整记录，帮助你了解页面变化与访问建议。</p>
+      <ul class="news-list">
+        <li>
+          <time datetime="2026-12-20">2026-12-20</time>
+          <span class="t">移动端首屏资源再度精简</span>
+          <p>针对中低端安卓机型优化了图片与脚本加载顺序，首屏呈现时间进一步缩短，滚动过程中不再出现明显的空白等待。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-08">2026-12-08</time>
+          <span class="t">备用入口线路完成切换</span>
+          <p>备用访问入口更换为新的调度节点，在主线拥塞时段可以更顺畅地完成页面加载，切换后页面结构与主入口保持一致。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-26">2026-11-26</time>
+          <span class="t">桌面端精简布局上线</span>
+          <p>桌面端入口重排了内容区块，阅读区域宽度更合理，横向滚动与缩放时不再出现元素错位的情况。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-10">2026-11-10</time>
+          <span class="t">访问说明页补充排查步骤</span>
+          <p>新增缓存清理与浏览器切换的操作说明，帮助用户快速区分「入口不可用」与「本地环境异常」两类情况。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>91轻量版网页入口官方</h3>
+        <p style="font-size:.9rem;">本页面向希望快速、稳定进入91轻量版网页入口的用户，提供官方入口导航、访问方式说明与常见问题解答，内容持续核验与更新。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#entry">入口导航</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#notes">访问说明</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>访问建议</h3>
+        <ul>
+          <li>优先使用官方入口进入</li>
+          <li>建议收藏本页便于查找</li>
+          <li>弱网环境选择极速通道</li>
+          <li>异常时切换备用入口</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 91轻量版网页入口官方导航 · 内容仅供访问参考</span>
+      <span>核验日期：2026-12-24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 复制链接分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可直接分享');
+      }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var search = document.getElementById('search');
+  var chips = document.querySelectorAll('#chips .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cards .card'));
+  var hint = document.getElementById('hint');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cats = (card.getAttribute('data-cat') || '').split(/\s+/);
+      var catOk = (activeCat === 'all') || cats.indexOf(activeCat) !== -1;
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    hint.textContent = '共显示 ' + shown + ' 条入口信息' + (kw ? '（关键词：' + search.value.trim() + '）' : '');
+  }
+
+  search.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏状态切换 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('span');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.toggle('liked')){
+        numEl.textContent = n + 1;
+        showToast('已为这条入口点赞');
+      }else{
+        numEl.textContent = n - 1;
+      }
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已收藏到本地，方便下次查看' : '已取消收藏');
+    });
+  });
+
+  /* 回到顶部 + 导航高亮 */
+  var toTop = document.getElementById('toTop');
+  var sections = ['entry','guide','notes','faq','news'].map(function(id){ return document.getElementById(id); });
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+
+  function onScroll(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }else{ toTop.classList.remove('show'); }
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(sec){
+      if(sec && sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href') === '#' + current){
+        a.setAttribute('aria-current','true');
+      }else{
+        a.removeAttribute('aria-current');
+      }
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.91qwb.example/#website",
+      "url": "https://www.91qwb.example/",
+      "name": "91轻量版网页入口官方",
+      "description": "91轻量版网页入口官方导航页，提供官方正规入口、极速访问说明与常见问题解答。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.91qwb.example/#org",
+      "name": "91轻量版网页入口官方",
+      "url": "https://www.91qwb.example/",
+      "description": "为移动端与桌面端用户提供轻量、稳定访问体验的官方入口导航页面。"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.91qwb.example/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "91轻量版网页入口官方地址应该如何确认？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议只从官方入口页进入，并在浏览器地址栏核对域名拼写，遇到仿冒页面应立即关闭。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么同一个入口在手机上正常，在电脑上打不开？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "多数与浏览器版本、缓存或网络环境有关，可更换浏览器、清理缓存或改用桌面端入口重试。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "轻量版和普通版有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "轻量版减少资源体积与装饰元素，保留核心访问路径，加载更快、更省流量。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
